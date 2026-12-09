@@ -1,1 +1,1 @@
-** Mana-Pygame-game 10.c klase Everts Sākums manam projektam!
+## Mana-Pygame-game 10.c klase Everts Sākums manam projektam!
